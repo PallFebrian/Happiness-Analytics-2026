@@ -86,4 +86,7 @@ Data mengikuti ketentuan lisensi masing-masing sumber; tidak ada klaim kepemilik
 
 Kelompok 6 — Statistik semester 5, Universitas Esa Unggul.
 
-Hanum Hawa Khumaira Awisno, Nopep, dan Niken.
+- Hanum Hawa Khumaira Awisno
+- Muhammad Naufal Febrian
+- Niken Rahma Diasri
+
