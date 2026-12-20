@@ -1,7 +1,9 @@
-requests
 beautifulsoup4
-pandas
-numpy
-scipy
 matplotlib
+numpy
 openpyxl
+pandas
+plotly
+requests
+scipy
+streamlit
