@@ -1,0 +1,6 @@
+H0: korelasi populasi = 0; H1: korelasi populasi tidak sama dengan 0. Alpha 0.05.
+Spearman merupakan analisis utama; Pearson dan Pearson log GDP merupakan analisis tambahan.
+Pearson GDP: n=143, koefisien=0.6922, p=1.0189e-21; H0 ditolak
+Spearman GDP: n=143, koefisien=0.8010, p=3.23349e-33; H0 ditolak
+Pearson log GDP: n=143, koefisien=0.7910, p=7.02247e-32; H0 ditolak
+Hubungan statistik tidak membuktikan sebab-akibat. Hasil hanya berlaku untuk negara dengan data lengkap; pengujian bersifat eksploratif dan mengasumsikan observasi independen.

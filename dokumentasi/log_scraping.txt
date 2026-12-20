@@ -1,0 +1,85 @@
+============================================================
+WEB SCRAPING WORLD HAPPINESS REPORT 2026
+Project UAS Statistik - Kelompok 6
+============================================================
+Waktu pengambilan: 2026-12-19 20:41:53.772798
+Sumber: https://www.worldhappiness.report/data-sharing/
+
+[1] Mengakses website...
+HTTP Status: 200
+
+[2] Membaca struktur HTML...
+Jumlah tautan ditemukan: 125
+
+[3] Mencari dataset WHR 2026...
+Nama file: WHR26_Data_Figure_2.1.xlsx
+URL dataset: https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx
+
+[4] Mengunduh dataset...
+File tersimpan: C:\ESA UNGGUL\ESA UNGGUL (SEM5)\Statistik\Happiness_Kel6\data\raw\WHR26_Data_Figure_2.1.xlsx
+Ukuran file: 130.42 KB
+
+[5] Memeriksa isi dataset...
+Daftar sheet: ['Data for Figure 2.1 (2011–2025)']
+
+------------------------------------------------------------
+Nama sheet: Data for Figure 2.1 (2011–2025)
+Jumlah baris: 2116
+Jumlah kolom: 13
+
+Daftar kolom:
+1. Year
+2. Rank
+3. Country name
+4. Life evaluation (3-year average)
+5. Lower whisker
+6. Upper whisker
+7. Explained by: Log GDP per capita
+8. Explained by: Social support
+9. Explained by: Healthy life expectancy
+10. Explained by: Freedom to make life choices
+11. Explained by: Generosity
+12. Explained by: Perceptions of corruption
+13. Dystopia + residual
+
+Contoh 5 baris pertama:
+ Year  Rank Country name  Life evaluation (3-year average)  Lower whisker  Upper whisker  Explained by: Log GDP per capita  Explained by: Social support  Explained by: Healthy life expectancy  Explained by: Freedom to make life choices  Explained by: Generosity  Explained by: Perceptions of corruption  Dystopia + residual
+ 2025     1      Finland                             7.764          7.690          7.837                             1.915                         1.638                                  0.939                                       1.105                     0.093                                    0.491                1.582
+ 2025     2      Iceland                             7.540          7.449          7.630                             1.971                         1.720                                  0.996                                       1.105                     0.187                                    0.187                1.373
+ 2025     3      Denmark                             7.539          7.446          7.631                             1.986                         1.633                                  0.930                                       1.081                     0.125                                    0.474                1.310
+ 2025     4   Costa Rica                             7.439          7.356          7.522                             1.697                         1.483                                  0.739                                       1.101                     0.059                                    0.122                2.236
+ 2025     5       Sweden                             7.255          7.172          7.337                             1.950                         1.570                                  1.027                                       1.070                     0.149                                    0.447                1.041
+
+Jumlah missing value:
+Year                                             0
+Rank                                             0
+Country name                                     0
+Life evaluation (3-year average)                 0
+Lower whisker                                 1094
+Upper whisker                                 1094
+Explained by: Log GDP per capita              1097
+Explained by: Social support                  1097
+Explained by: Healthy life expectancy         1100
+Explained by: Freedom to make life choices    1099
+Explained by: Generosity                      1097
+Explained by: Perceptions of corruption       1098
+Dystopia + residual                           1103
+
+Tipe data:
+Year                                            int64
+Rank                                            int64
+Country name                                      str
+Life evaluation (3-year average)              float64
+Lower whisker                                 float64
+Upper whisker                                 float64
+Explained by: Log GDP per capita              float64
+Explained by: Social support                  float64
+Explained by: Healthy life expectancy         float64
+Explained by: Freedom to make life choices    float64
+Explained by: Generosity                      float64
+Explained by: Perceptions of corruption       float64
+Dystopia + residual                           float64
+
+============================================================
+PENGAMBILAN DATA BERHASIL
+============================================================
