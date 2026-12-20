@@ -1,5 +1,5 @@
-Country name,Rank,Happiness,key,GDP_2023,GDP_2024,GDP_2025,GDP per capita PPP
-Taiwan Province of China,26,6.714,"taiwan, china",,,,
-Venezuela,80,5.756,"venezuela, rb",,,,
-Yemen,142,3.532,"yemen, rep.",,,,
-Afghanistan,147,1.446,afghanistan,1983.81261992909,1964.45228895456,,
+Country name,Rank,Happiness,key,GDP_2023,GDP_2024,GDP_2025,GDP per capita PPP,Exclusion reason
+Taiwan Province of China,26,6.714,"taiwan, china",,,,,GDP_2023 missing; GDP_2024 missing; GDP_2025 missing
+Venezuela,80,5.756,"venezuela, rb",,,,,GDP_2023 missing; GDP_2024 missing; GDP_2025 missing
+Yemen,142,3.532,"yemen, rep.",,,,,GDP_2023 missing; GDP_2024 missing; GDP_2025 missing
+Afghanistan,147,1.446,afghanistan,1983.81261992909,1964.45228895456,,,GDP_2025 missing

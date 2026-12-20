@@ -1,5 +1,5 @@
 from pathlib import Path
-import sys, subprocess
+import sys, subprocess, json
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -20,7 +20,9 @@ with st.sidebar:
 palette = appearance(mode)
 st.markdown(f'<div class="breadcrumb">Research workspace / {menu}</div>',unsafe_allow_html=True)
 st.title(menu)
-st.caption('World Happiness Analytics 2026 · GDP per kapita dan evaluasi kehidupan')
+st.caption('Analisis Hubungan GDP per Kapita dan Tingkat Kebahagiaan Negara Berdasarkan World Happiness Report 2026')
+if not (ROOT/'dokumentasi/integration_success.txt').exists():
+    st.warning('Output lama / integrasi belum tervalidasi. Jalankan run_project.py sebelum menggunakan hasil sebagai hasil final.')
 clean = ROOT/'data/clean/happiness_gdp.csv'
 excluded = ROOT/'data/clean/excluded_countries.csv'
 results = ROOT/'output/analisis/korelasi.csv'
@@ -34,6 +36,14 @@ x = 'GDP per capita PPP'; y = 'Happiness'; country = 'Country name'
 main = r.loc[r.Method.eq('Spearman GDP')].iloc[0]
 if not r['n'].eq(len(df)).all():
     st.error('Jumlah observasi tidak konsisten. Jalankan ulang pipeline.'); st.stop()
+def validation_data():
+    path = ROOT/'dokumentasi/validasi_scraping.csv'
+    if not path.exists(): return None
+    return pd.read_csv(path)
+
+def validation_count(v):
+    return int(v['valid'].astype(str).str.lower().eq('true').sum())
+
 def download(path, label):
     st.download_button(label, path.read_bytes(), file_name=path.name, mime='text/csv' if path.suffix=='.csv' else 'text/plain', key=str(path), type='primary' if path==clean else 'secondary')
 def chart(fig):
@@ -58,7 +68,21 @@ elif menu == 'Data Collection':
     st.markdown('[World Happiness Report — Data Sharing](https://www.worldhappiness.report/data-sharing/) · scraping tautan HTML dengan Requests dan BeautifulSoup, kemudian unduh Excel.')
     st.markdown('[World Bank — GDP per capita PPP](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD) · unduhan CSV resmi, indikator NY.GDP.PCAP.PP.KD.')
     st.info('GDP PPP harga konstan 2021, rata-rata 2023–2025. Kolom kontribusi Explained by: Log GDP per capita tidak digunakan sebagai GDP aktual.')
-    for name in ['scrape_happiness.py','scrape_gdp.py']:
+    st.markdown('[Gallup — tabel HTML](https://www.gallup.com/analytics/349487/world-happiness-report.aspx) · ekstraksi baris dan validasi terhadap Excel resmi.')
+    v = validation_data()
+    evidence = ROOT/'dokumentasi/gallup_scraping.json'
+    if evidence.exists():
+        log_data = json.loads(evidence.read_text(encoding='utf-8'))
+        if log_data.get('status') == 'success' and v is not None:
+            a,b,c = st.columns(3)
+            a.metric('Baris HTML', log_data['rows']); b.metric('Tervalidasi', validation_count(v)); c.metric('Ketidaksesuaian', len(v)-validation_count(v))
+        with st.expander('Bukti scraping HTML Gallup'):
+            st.json(log_data)
+            html = ROOT/'dokumentasi/gallup_source.html'
+            if html.exists(): download(html,'Unduh HTML sumber')
+            csv = ROOT/'data/raw/happiness_scraping_html.csv'
+            if csv.exists(): download(csv,'Unduh hasil scraping HTML')
+    for name in ['scrape_happiness.py','scrape_tabel_happiness.py','validate_happiness.py','scrape_gdp.py']:
         with st.expander(name): st.code((ROOT/name).read_text(encoding='utf-8'), language='python')
     log = ROOT/'dokumentasi/log_scraping.txt'
     if log.exists():
@@ -67,9 +91,14 @@ elif menu == 'Data Collection':
 elif menu == 'Data Cleaning':
     st.subheader('Penggabungan dan seleksi data')
     st.write('Filter WHR tahun 2025, samakan nama negara melalui alias eksplisit, gabungkan data GDP, lalu pertahankan observasi dengan GDP lengkap tiga tahun dan skor valid.')
+    a,b,c = st.columns(3)
+    a.metric('Data awal',len(df)+len(ex)); b.metric('Data akhir',len(df)); c.metric('Dikeluarkan',len(ex))
     raw = ROOT/'data/raw/WHR26_Data_Figure_2.1.xlsx'
     with st.expander('Data mentah WHR'): st.dataframe(pd.read_excel(raw), use_container_width=True)
     with st.expander('Data mentah GDP'): st.dataframe(pd.read_csv(ROOT/'data/raw/worldbank_gdp_2023_2025.csv'), use_container_width=True)
+    v=ROOT/'dokumentasi/validasi_scraping.csv'
+    if v.exists():
+        vd=pd.read_csv(v); st.write(f'Validasi HTML: {validation_count(vd)} cocok dari {len(vd)} baris'); st.dataframe(vd); download(v,'Unduh validasi')
     q = st.text_input('Cari negara')
     st.dataframe(df[df[country].str.contains(q,case=False,regex=False)], hide_index=True, use_container_width=True)
     download(clean,'Unduh dataset bersih')
@@ -90,6 +119,7 @@ elif menu == 'Statistical Analysis':
     chart(px.bar(r,x='Method',y='coefficient',range_y=[-1,1],text_auto='.4f'))
     st.write('Spearman mengukur hubungan monoton berdasarkan peringkat; Pearson mengukur hubungan linear. Pearson log GDP menggunakan transformasi logaritmik.')
     st.write(f"Spearman: ρ = {main.coefficient:.4f}, p = {main.p_value:.3e}. {'H₀ ditolak' if main.p_value<.05 else 'H₀ tidak ditolak'}.")
+    st.write('Koefisien positif menunjukkan kecenderungan hubungan searah, bukan persentase pengaruh. P-value di bawah 0,05 mendukung penolakan H₀; korelasi tidak membuktikan sebab-akibat.')
     download(results,'Unduh hasil korelasi')
 else:
     st.subheader('Kesimpulan penelitian')
