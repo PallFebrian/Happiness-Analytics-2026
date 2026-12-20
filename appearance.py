@@ -42,6 +42,12 @@ def appearance(mode):
     [data-testid="stExpander"] summary {color:VAR_text;}
     @media(max-width:800px){[data-testid="stMainBlockContainer"]{padding:2.5rem 1rem 2rem;}.stApp h1{font-size:27px;}[data-testid="stHorizontalBlock"]{flex-wrap:wrap;}[data-testid="stHorizontalBlock"] > [data-testid="stColumn"]{min-width:140px;flex:1 1 42%;}}
     '''
+    css += """
+    .stApp [data-testid="stAlert"] p, .stApp [data-testid="stAlert"] [data-testid="stMarkdownContainer"] {color:#142237!important;}
+    .stApp [data-testid="stTextInput"] input {background:VAR_surface!important;color:VAR_text!important;caret-color:VAR_text;}
+    .stApp [data-testid="stTextInput"] input::placeholder {color:VAR_muted!important;}
+    .stApp [data-testid="stCaptionContainer"] p {opacity:1!important;}
+    """
     for k,v in p.items(): css=css.replace('VAR_'+k,v)
     st.markdown('<style>'+css+'</style>',unsafe_allow_html=True)
     return p

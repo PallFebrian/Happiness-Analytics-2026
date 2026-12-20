@@ -2,7 +2,7 @@
 WEB SCRAPING WORLD HAPPINESS REPORT 2026
 Project UAS Statistik - Kelompok 6
 ============================================================
-Waktu pengambilan: 2026-12-19 20:41:53.772798
+Waktu pengambilan: 2026-12-20 22:10:28.702486
 Sumber: https://www.worldhappiness.report/data-sharing/
 
 [1] Mengakses website...

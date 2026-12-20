@@ -1,0 +1,148 @@
+Country name_official,Rank,Happiness_official,Country name_html,Happiness_html,_merge,difference,valid
+Finland,1,7.764,Finland,7.764,both,0.0,True
+Iceland,2,7.54,Iceland,7.54,both,0.0,True
+Denmark,3,7.539,Denmark,7.539,both,0.0,True
+Costa Rica,4,7.439,Costa Rica,7.439,both,0.0,True
+Sweden,5,7.255,Sweden,7.255,both,0.0,True
+Norway,6,7.242,Norway,7.242,both,0.0,True
+Netherlands,7,7.223,Netherlands,7.223,both,0.0,True
+Israel,8,7.187,Israel,7.187,both,0.0,True
+Luxembourg,9,7.063,Luxembourg,7.063,both,0.0,True
+Switzerland,10,7.018,Switzerland,7.018,both,0.0,True
+New Zealand,11,6.995,New Zealand,6.995,both,0.0,True
+Mexico,12,6.972,Mexico,6.972,both,0.0,True
+Ireland,13,6.928,Ireland,6.928,both,0.0,True
+Belgium,14,6.926,Belgium,6.926,both,0.0,True
+Australia,15,6.916,Australia,6.916,both,0.0,True
+Kosovo,16,6.91,Kosovo,6.91,both,0.0,True
+Germany,17,6.882,Germany,6.882,both,0.0,True
+Slovenia,18,6.868,Slovenia,6.868,both,0.0,True
+Austria,19,6.845,Austria,6.845,both,0.0,True
+Czechia,20,6.821,Czech Republic,6.821,both,0.0,True
+United Arab Emirates,21,6.821,United Arab Emirates,6.821,both,0.0,True
+Saudi Arabia,22,6.817,Saudi Arabia,6.817,both,0.0,True
+United States,23,6.816,United States of America,6.816,both,0.0,True
+Poland,24,6.768,Poland,6.768,both,0.0,True
+Canada,25,6.741,Canada,6.741,both,0.0,True
+Taiwan Province of China,26,6.714,"Taiwan, Province of China",6.714,both,0.0,True
+Belize,27,6.711,Belize,6.711,both,0.0,True
+Lithuania,28,6.704,Lithuania,6.704,both,0.0,True
+United Kingdom,29,6.694,United Kingdom of Great Britain and Northern Ireland,6.694,both,0.0,True
+Serbia,30,6.691,Serbia,6.691,both,0.0,True
+Uruguay,31,6.635,Uruguay,6.635,both,0.0,True
+Brazil,32,6.634,Brazil,6.634,both,0.0,True
+Kazakhstan,33,6.633,Kazakhstan,6.633,both,0.0,True
+Romania,34,6.629,Romania,6.629,both,0.0,True
+France,35,6.586,France,6.586,both,0.0,True
+Singapore,36,6.585,Singapore,6.585,both,0.0,True
+El Salvador,37,6.578,El Salvador,6.578,both,0.0,True
+Italy,38,6.574,Italy,6.574,both,0.0,True
+Panama,39,6.547,Panama,6.547,both,0.0,True
+Kuwait,40,6.543,Kuwait,6.543,both,0.0,True
+Spain,41,6.54,Spain,6.54,both,0.0,True
+Guatemala,42,6.533,Guatemala,6.533,both,0.0,True
+Malta,43,6.436,Malta,6.436,both,0.0,True
+Argentina,44,6.43,Argentina,6.43,both,0.0,True
+Viet Nam,45,6.428,Vietnam,6.428,both,0.0,True
+Estonia,46,6.41,Estonia,6.41,both,0.0,True
+Bosnia and Herzegovina,47,6.381,Bosnia and Herzegovina,6.381,both,0.0,True
+Latvia,48,6.365,Latvia,6.365,both,0.0,True
+Jamaica,49,6.305,Jamaica,6.305,both,0.0,True
+Chile,50,6.302,Chile,6.302,both,0.0,True
+Nicaragua,51,6.301,Nicaragua,6.301,both,0.0,True
+Thailand,52,6.296,Thailand,6.296,both,0.0,True
+Uzbekistan,53,6.283,Uzbekistan,6.283,both,0.0,True
+Slovakia,54,6.255,Slovakia,6.255,both,0.0,True
+Bahrain,55,6.254,Bahrain,6.254,both,0.0,True
+Philippines,56,6.206,Philippines,6.206,both,0.0,True
+Paraguay,57,6.198,Paraguay,6.198,both,0.0,True
+Oman,58,6.197,Oman,6.197,both,0.0,True
+Ecuador,59,6.144,Ecuador,6.144,both,0.0,True
+Montenegro,60,6.139,Montenegro,6.139,both,0.0,True
+Japan,61,6.13,Japan,6.13,both,0.0,True
+Cyprus,62,6.126,Cyprus,6.126,both,0.0,True
+Honduras,63,6.096,Honduras,6.096,both,0.0,True
+Dominican Republic,64,6.093,The Dominican Republic,6.093,both,0.0,True
+China,65,6.074,China,6.074,both,0.0,True
+Kyrgyzstan,66,6.049,Kyrgyzstan,6.049,both,0.0,True
+Republic of Korea,67,6.04,South Korea,6.04,both,0.0,True
+Colombia,68,6.04,Colombia,6.04,both,0.0,True
+Portugal,69,6.029,Portugal,6.029,both,0.0,True
+Croatia,70,6.009,Croatia,6.009,both,0.0,True
+Malaysia,71,6.005,Malaysia,6.005,both,0.0,True
+Peru,72,5.974,Peru,5.974,both,0.0,True
+Mauritius,73,5.939,Mauritius,5.939,both,0.0,True
+Hungary,74,5.937,Hungary,5.937,both,0.0,True
+Mongolia,75,5.936,Mongolia,5.936,both,0.0,True
+Trinidad and Tobago,76,5.905,Trinidad and Tobago,5.905,both,0.0,True
+Republic of Moldova,77,5.851,Republic of Moldova,5.851,both,0.0,True
+Bolivia,78,5.835,Bolivia,5.835,both,0.0,True
+Russian Federation,79,5.834,Russian Federation,5.834,both,0.0,True
+Venezuela,80,5.756,Venezuela,5.756,both,0.0,True
+Libya,81,5.731,Libya,5.731,both,0.0,True
+North Macedonia,82,5.719,North Macedonia,5.719,both,0.0,True
+Algeria,83,5.714,Algeria,5.714,both,0.0,True
+Bulgaria,84,5.703,Bulgaria,5.703,both,0.0,True
+Greece,85,5.697,Greece,5.697,both,0.0,True
+Albania,86,5.662,Albania,5.662,both,0.0,True
+Indonesia,87,5.617,Indonesia,5.617,both,0.0,True
+Tajikistan,88,5.591,Tajikistan,5.591,both,0.0,True
+Armenia,89,5.584,Armenia,5.584,both,0.0,True
+Hong Kong SAR of China,90,5.569,Hong Kong (S.A.R. of China),5.569,both,0.0,True
+Georgia,91,5.517,Georgia,5.517,both,0.0,True
+Lao PDR,92,5.515,Lao People's Democratic Republic,5.515,both,0.0,True
+Mozambique,93,5.336,Mozambique,5.336,both,0.0,True
+Türkiye,94,5.3,Türkiye,5.3,both,0.0,True
+Iraq,95,5.212,Iraq,5.212,both,0.0,True
+Gabon,96,5.167,Gabon,5.167,both,0.0,True
+Iran,97,5.151,Iran,5.151,both,0.0,True
+Côte d’Ivoire,98,5.148,Côte d'Ivoire,5.148,both,0.0,True
+Nepal,99,5.147,Nepal,5.147,both,0.0,True
+Cameroon,100,5.083,Cameroon,5.083,both,0.0,True
+South Africa,101,5.009,South Africa,5.009,both,0.0,True
+Azerbaijan,102,4.993,Azerbaijan,4.993,both,0.0,True
+Niger,103,4.94,Niger,4.94,both,0.0,True
+Pakistan,104,4.868,Pakistan,4.868,both,0.0,True
+Tunisia,105,4.798,Tunisia,4.798,both,0.0,True
+Nigeria,106,4.788,Nigeria,4.788,both,0.0,True
+Senegal,107,4.787,Senegal,4.787,both,0.0,True
+Namibia,108,4.781,Namibia,4.781,both,0.0,True
+State of Palestine,109,4.694,State of Palestine,4.694,both,0.0,True
+Kenya,110,4.674,Kenya,4.674,both,0.0,True
+Ukraine,111,4.658,Ukraine,4.658,both,0.0,True
+Morocco,112,4.646,Morocco,4.646,both,0.0,True
+Guinea,113,4.609,Guinea,4.609,both,0.0,True
+Mali,114,4.588,Mali,4.588,both,0.0,True
+Ghana,115,4.554,Ghana,4.554,both,0.0,True
+India,116,4.536,India,4.536,both,0.0,True
+Somalia,117,4.508,Somalia,4.508,both,0.0,True
+Uganda,118,4.491,Uganda,4.491,both,0.0,True
+Jordan,119,4.478,Jordan,4.478,both,0.0,True
+Mauritania,120,4.473,Mauritania,4.473,both,0.0,True
+Cambodia,121,4.462,Cambodia,4.462,both,0.0,True
+Congo,122,4.456,The Republic of the Congo,4.456,both,0.0,True
+Burkina Faso,123,4.455,Burkina Faso,4.455,both,0.0,True
+Benin,124,4.393,Benin,4.393,both,0.0,True
+Chad,125,4.385,Chad,4.385,both,0.0,True
+Lesotho,126,4.375,Lesotho,4.375,both,0.0,True
+Bangladesh,127,4.319,Bangladesh,4.319,both,0.0,True
+Gambia,128,4.306,Gambia,4.306,both,0.0,True
+Myanmar,129,4.287,Myanmar,4.287,both,0.0,True
+Liberia,130,4.28,Liberia,4.28,both,0.0,True
+Togo,131,4.277,Togo,4.277,both,0.0,True
+Madagascar,132,4.174,Madagascar,4.174,both,0.0,True
+Zambia,133,4.106,Zambia,4.106,both,0.0,True
+Sri Lanka,134,4.013,Sri Lanka,4.013,both,0.0,True
+Ethiopia,135,3.985,Ethiopia,3.985,both,0.0,True
+Comoros,136,3.925,The Comoros,3.925,both,0.0,True
+Eswatini,137,3.909,Eswatini,3.909,both,0.0,True
+Tanzania,138,3.902,Tanzania,3.902,both,0.0,True
+Egypt,139,3.862,Egypt,3.862,both,0.0,True
+DR Congo,140,3.761,The Democratic Republic of the Congo,3.761,both,0.0,True
+Lebanon,141,3.723,Lebanon,3.723,both,0.0,True
+Yemen,142,3.532,Yemen,3.532,both,0.0,True
+Botswana,143,3.464,Botswana,3.464,both,0.0,True
+Zimbabwe,144,3.346,Zimbabwe,3.346,both,0.0,True
+Malawi,145,3.284,Malawi,3.284,both,0.0,True
+Sierra Leone,146,3.251,Sierra Leone,3.251,both,0.0,True
+Afghanistan,147,1.446,Afghanistan,1.446,both,0.0,True
